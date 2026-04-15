@@ -6,68 +6,139 @@
   <title>Travel Booking</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-gray-100">
+
+<body class="bg-gray-50">
 
   <!-- Navbar -->
-  <nav class="bg-blue-600 p-4 text-white flex justify-between items-center">
+  <nav class="bg-gradient-to-r from-indigo-600 to-purple-600 p-4 text-white flex justify-between items-center">
     <h1 class="text-2xl font-bold">TravelNow</h1>
     <div class="space-x-6">
-      <a href="#" class="hover:underline">Flights</a>
-      <a href="#" class="hover:underline">Hotels</a>
-      <a href="#" class="hover:underline">Trains</a>
-      <a href="#" class="hover:underline">Login</a>
+      <a href="#" class="hover:text-yellow-300">Flights</a>
+      <a href="#" class="hover:text-yellow-300">Hotels</a>
+      <a href="#" class="hover:text-yellow-300">Trains</a>
+      <a href="#" class="hover:text-yellow-300">Login</a>
     </div>
   </nav>
 
   <!-- Hero Section -->
-  <section class="bg-blue-500 text-white py-16 text-center">
-    <h2 class="text-4xl font-bold mb-4">Book Your Next Trip</h2>
-    <p class="mb-8">Flights, Hotels & More at the Best Prices</p>
+  <section class="bg-gradient-to-r from-indigo-500 to-purple-500 text-white py-16 text-center">
+    <h2 class="text-4xl font-bold mb-4">Explore the World ✈️</h2>
+    <p class="mb-8">Find best deals on flights, hotels & more</p>
+
+    <!-- Tabs -->
+    <div class="flex justify-center mb-6 space-x-4">
+      <button class="bg-white text-indigo-600 px-4 py-2 rounded shadow">Flights</button>
+      <button class="bg-white/30 px-4 py-2 rounded">Hotels</button>
+      <button class="bg-white/30 px-4 py-2 rounded">Trains</button>
+    </div>
 
     <!-- Search Box -->
-    <div class="bg-white rounded-lg shadow-lg p-6 max-w-4xl mx-auto text-black grid md:grid-cols-4 gap-4">
+    <div class="bg-white rounded-lg shadow-xl p-6 max-w-5xl mx-auto text-black grid md:grid-cols-5 gap-4">
       <input type="text" placeholder="From" class="p-2 border rounded">
       <input type="text" placeholder="To" class="p-2 border rounded">
       <input type="date" class="p-2 border rounded">
-      <button class="bg-blue-600 text-white rounded p-2 hover:bg-blue-700">Search</button>
+      <input type="date" class="p-2 border rounded">
+      <button class="bg-indigo-600 text-white rounded p-2 hover:bg-indigo-700">Search</button>
     </div>
   </section>
 
   <!-- Popular Destinations -->
   <section class="py-12 px-6">
-    <h3 class="text-2xl font-bold mb-6 text-center">Popular Destinations</h3>
+    <h3 class="text-3xl font-bold mb-8 text-center">🌍 Popular Destinations</h3>
 
     <div class="grid md:grid-cols-3 gap-6">
-      
-      <div class="bg-white rounded-lg shadow-md overflow-hidden">
-        <img src="https://source.unsplash.com/400x300/?paris" alt="Paris">
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 transition">
+        <img src="https://source.unsplash.com/400x300/?paris">
         <div class="p-4">
           <h4 class="font-bold text-lg">Paris</h4>
-          <p>Starting from ₹40,000</p>
+          <p class="text-gray-600">Starting from ₹40,000</p>
         </div>
       </div>
 
-      <div class="bg-white rounded-lg shadow-md overflow-hidden">
-        <img src="https://source.unsplash.com/400x300/?maldives" alt="Maldives">
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 transition">
+        <img src="https://source.unsplash.com/400x300/?maldives">
         <div class="p-4">
           <h4 class="font-bold text-lg">Maldives</h4>
-          <p>Starting from ₹50,000</p>
+          <p class="text-gray-600">Starting from ₹50,000</p>
         </div>
       </div>
 
-      <div class="bg-white rounded-lg shadow-md overflow-hidden">
-        <img src="https://source.unsplash.com/400x300/?dubai" alt="Dubai">
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 transition">
+        <img src="https://source.unsplash.com/400x300/?dubai">
         <div class="p-4">
           <h4 class="font-bold text-lg">Dubai</h4>
-          <p>Starting from ₹30,000</p>
+          <p class="text-gray-600">Starting from ₹30,000</p>
         </div>
       </div>
+    </div>
+  </section>
 
+  <!-- Featured Hotels -->
+  <section class="py-12 px-6 bg-gray-100">
+    <h3 class="text-3xl font-bold mb-8 text-center">🏨 Featured Hotels</h3>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-4 rounded-lg shadow">
+        <h4 class="font-bold">Luxury Resort</h4>
+        <p class="text-gray-500">5-star hotel with sea view</p>
+        <p class="text-indigo-600 font-bold mt-2">₹8,000/night</p>
+      </div>
+
+      <div class="bg-white p-4 rounded-lg shadow">
+        <h4 class="font-bold">City Hotel</h4>
+        <p class="text-gray-500">In the heart of the city</p>
+        <p class="text-indigo-600 font-bold mt-2">₹4,500/night</p>
+      </div>
+
+      <div class="bg-white p-4 rounded-lg shadow">
+        <h4 class="font-bold">Budget Stay</h4>
+        <p class="text-gray-500">Affordable and comfortable</p>
+        <p class="text-indigo-600 font-bold mt-2">₹2,000/night</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offers -->
+  <section class="py-12 px-6">
+    <h3 class="text-3xl font-bold mb-8 text-center">🎁 Special Offers</h3>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-indigo-600 text-white p-6 rounded-lg shadow">
+        <h4 class="text-xl font-bold">Flat 20% OFF</h4>
+        <p>On all international flights</p>
+      </div>
+
+      <div class="bg-purple-600 text-white p-6 rounded-lg shadow">
+        <h4 class="text-xl font-bold">Hotel Deals</h4>
+        <p>Save up to 30% on bookings</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-12 px-6 bg-gray-100">
+    <h3 class="text-3xl font-bold mb-8 text-center">⭐ What Users Say</h3>
+
+    <div class="grid md:grid-cols-3 gap-6 text-center">
+      <div class="bg-white p-6 rounded-lg shadow">
+        <p>"Amazing experience booking here!"</p>
+        <h4 class="mt-4 font-bold">Rahul</h4>
+      </div>
+
+      <div class="bg-white p-6 rounded-lg shadow">
+        <p>"Best prices and easy to use."</p>
+        <h4 class="mt-4 font-bold">Priya</h4>
+      </div>
+
+      <div class="bg-white p-6 rounded-lg shadow">
+        <p>"Highly recommend this site."</p>
+        <h4 class="mt-4 font-bold">Amit</h4>
+      </div>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="bg-blue-600 text-white text-center p-4">
+  <footer class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white text-center p-4">
     <p>© 2026 TravelNow. All rights reserved.</p>
   </footer>
 
